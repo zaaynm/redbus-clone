@@ -18,7 +18,7 @@ const routeRoutes = require("./routes/route");
 app.post("/v1/api/stripe-payments", async (req, res) => {
   const { product, token } = req.body;
   console.log("PRODUCT", product);
-  console.log("PRICE", product.poice);
+  console.log("PRICE", product.price);
   const idempontencyKey = uuidv4();
   return stripe.customers
     .create({
